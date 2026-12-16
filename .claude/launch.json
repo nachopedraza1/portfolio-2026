@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-Command", "fnm env --shell powershell | Out-String | Invoke-Expression; fnm use 20; Set-Location C:\\Repos\\portfolio-2026; npm run dev -- --port 3100"],
+      "port": 3100
+    }
+  ]
+}
