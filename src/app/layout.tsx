@@ -14,13 +14,16 @@ const instrument = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://juanpedraza.vercel.app"),
   title: "Juan Pedraza — Full Stack Developer",
   description:
     "Full Stack Developer con más de 6 años de experiencia: TypeScript, NestJS, React, Next.js, PostgreSQL, RabbitMQ, AWS y Docker. Creador de BarberApp.",
   openGraph: {
     title: "Juan Pedraza — Full Stack Developer",
     description: "TypeScript · NestJS · React · Next.js · AWS · Docker. Creador de BarberApp.",
-    images: ["/img/barberapp/01_admin_dashboard.jpg"],
+    url: "https://juanpedraza.vercel.app",
+    type: "website",
+    images: [{ url: "/img/barberapp/01_admin_dashboard.jpg", width: 2400, height: 1500 }],
   },
 };
 
