@@ -42,8 +42,8 @@ export const ui = {
     },
     titleEm: { es: "sin perder el detalle.", en: "without losing the details." },
     body: {
-      es: "Soy desarrollador Full Stack con más de 6 años de experiencia. Hoy trabajo en SYSTEL Global en una plataforma cloud que sincroniza balanzas comerciales con ERPs externos, y en paralelo creé BarberApp, un SaaS multi-tenant que usan barberías de tres países. Me muevo cómodo en todo el stack: diseño APIs y microservicios, armo interfaces cuidadas y despliego con Docker en AWS.",
-      en: "I'm a Full Stack Developer with 6+ years of experience. Today I work at SYSTEL Global on a cloud platform that syncs retail scales with external ERPs, and on the side I built BarberApp, a multi-tenant SaaS used by barbershops in three countries. I'm comfortable across the whole stack: I design APIs and microservices, build polished interfaces and deploy with Docker on AWS.",
+      es: "Soy desarrollador Full Stack con más de 6 años de experiencia. Trabajé en SYSTEL Global en una plataforma cloud que sincroniza balanzas comerciales con ERPs externos, y creé BarberApp, un SaaS multi-tenant que usan barberías de tres países. Me muevo cómodo en todo el stack: diseño APIs y microservicios, armo interfaces cuidadas y despliego con Docker en AWS.",
+      en: "I'm a Full Stack Developer with 6+ years of experience. I worked at SYSTEL Global on a cloud platform that syncs retail scales with external ERPs, and I built BarberApp, a multi-tenant SaaS used by barbershops in three countries. I'm comfortable across the whole stack: I design APIs and microservices, build polished interfaces and deploy with Docker on AWS.",
     },
   },
   stats: [
@@ -177,7 +177,7 @@ export const jobs: Job[] = [
     company: "SYSTEL Global",
     role: { es: "Full Stack Developer", en: "Full Stack Developer" },
     start: { es: "Abr 2025", en: "Apr 2025" },
-    end: null,
+    end: { es: "Dic 2026", en: "Dec 2026" },
     meta: { es: "Investigación y Desarrollo · Híbrido", en: "Research & Development · Hybrid" },
     bullets: [
       {
